@@ -1,0 +1,18 @@
+[package]
+name = "pqblocks-spki"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+authors = ["PQBlocks <contact@pqblocks.org>"]
+description = "Borrow and classify post-quantum SubjectPublicKeyInfo fields for certificate inventory"
+homepage = "https://pqblocks.org/"
+categories = ["cryptography", "no-std", "parser-implementations"]
+keywords = ["spki", "ml-dsa", "ml-kem", "slh-dsa", "x509"]
+include = ["src/**", "tests/**", "examples/**", "benches/**", "Cargo.lock", "*.md", "LICENSE", "NOTICE", "CITATION.cff", "deny.toml"]
+
+[dependencies]
+spki = { version = "0.8.1", default-features = false }
+
+[[bench]]
+name = "profile"
+harness = false

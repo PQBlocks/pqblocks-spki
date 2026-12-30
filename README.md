@@ -1,6 +1,12 @@
 # PQBlocks SPKI
 
-![Developer preview](https://img.shields.io/badge/status-developer%20preview-475569) · Rust · Apache-2.0 · By the PQBlocks Authors
+[![crates.io](https://img.shields.io/crates/v/pqblocks-spki.svg)](https://crates.io/crates/pqblocks-spki)
+[![API docs](https://docs.rs/pqblocks-spki/badge.svg)](https://docs.rs/pqblocks-spki/)
+[![Rust checks](https://github.com/PQBlocks/pqblocks-spki/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/PQBlocks/pqblocks-spki/actions/workflows/ci.yml)
+[![License](https://img.shields.io/crates/l/pqblocks-spki.svg)](https://github.com/PQBlocks/pqblocks-spki/blob/main/LICENSE)
+[![Developer preview](https://img.shields.io/badge/status-developer%20preview-475569)](https://github.com/PQBlocks/pqblocks-spki/blob/main/VERIFICATION_REPORT.md)
+
+Maintained by [PQBlocks](https://pqblocks.org/).
 
 Identify a certificate subject's public key from its DER SubjectPublicKeyInfo (SPKI). The library borrows the key octets and reports the observed OID, parameter set and algorithm role. It uses RustCrypto's SPKI decoder with no default features. The library uses `no_std` and forbids unsafe code in this crate.
 

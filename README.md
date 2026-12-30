@@ -4,11 +4,13 @@
 
 Identify a certificate subject's public key from its DER SubjectPublicKeyInfo (SPKI). The library borrows the key octets and reports the observed OID, parameter set and algorithm role. It uses RustCrypto's SPKI decoder with no default features. The library uses `no_std` and forbids unsafe code in this crate.
 
-**Preview 0.1.0.** For a local checkout next to your application, add this entry under `[dependencies]`.
+**Preview 0.1.0.** Add this entry under `[dependencies]`.
 
 ```toml
-pqblocks-spki = { path = "../pqblocks-spki" }
+pqblocks-spki = "0.1.0"
 ```
+
+[Crate](https://crates.io/crates/pqblocks-spki) · [API documentation](https://docs.rs/pqblocks-spki) · [Source](https://github.com/PQBlocks/pqblocks-spki)
 
 ## Quickstart
 
